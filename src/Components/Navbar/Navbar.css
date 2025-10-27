@@ -1,0 +1,138 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 20px 170px;
+  z-index: 100;
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 60px;
+  font-size: 20px;
+}
+
+.nav-menu li {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  font-size: 25px;
+  z-index: 100;
+  gap: 5px;
+  transition: 0.3s;
+}
+
+.nav-menu li img {
+  display: flex;
+  margin: auto;
+}
+
+.nav-menu li a {
+  text-decoration: none;
+  color: white;
+}
+
+.nav-menu li:hover {
+  transform: scale(1.2);
+  z-index: 101;
+}
+
+.nav-menu li img {
+  margin-top: 5px;
+  width: 40px;
+}
+
+.logo {
+  width: 200px;
+}
+
+.nav-connect {
+  padding: 15px 30px;
+  border-radius: 50px;
+  border: 2px solid white;
+  background: white;
+  color: black;
+  cursor: pointer;
+  font-size: 25px;
+  font-family: "Outfit", sans-serif;
+  transition: transform 0.4s ease;
+  position: relative;
+  text-decoration: none;
+  z-index: 100;
+}
+
+.nav-connect:hover {
+  transform: scale(1.1);
+  z-index: 101;
+}
+
+.nav-mob-close {
+  display: none;
+}
+
+.nav-mob-open {
+  display: none;
+}
+
+
+@media (max-width: 768px) {
+  .navbar {
+    margin: 20px 40px;
+  }
+
+  .nav-menu {
+    position: fixed;
+    flex-direction: column;
+    align-items: start;
+    justify-content: start;
+    top: 0;
+    right: -350px;
+    width: 300px;
+    height: 100vh;
+    background-color: #1e1e1e;
+    padding: 100px 30px;
+    gap: 40px;
+    transition: 0.5s ease;
+  }
+
+  .nav-menu li {
+    font-size: 22px;
+  }
+
+  .nav-mob-close {
+    display: block;
+    width: 30px;
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    cursor: pointer;
+  }
+
+  .nav-mob-open {
+    display: block;
+    width: 35px;
+    cursor: pointer;
+  }
+
+  .nav-connect {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    margin: 15px 25px;
+  }
+
+  .logo {
+    width: 120px;
+  }
+
+  .nav-menu {
+    width: 250px;
+  }
+}

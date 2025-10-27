@@ -1,0 +1,124 @@
+.profilepic {
+    border-radius: 50px;
+    margin-top: -15px;
+    width: 400px;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 80px;
+    gap: 35px;
+}
+
+.hero h2 {
+    text-align: center;
+    width: 70%;
+    font-size: 40px;
+    font-weight: 600;
+    font-family: "Outfit", sans-serif;
+}
+
+.colorname {
+    background: linear-gradient(rgb(83, 0, 160), rgb(211, 49, 203), rgb(255, 87, 152));
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: bold;
+}
+
+
+.hero p {
+    width: 60%;
+    text-align: center;
+    font-size: 20px;
+    font-family: "Outfit", sans-serif;
+    line-height: 1.6;
+}
+
+.hero-action {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    font-size: 24px;
+    font-weight: 500;
+    margin-bottom: 50px;
+}
+
+.hero-connect {
+    padding: 15px 30px;
+    border-radius: 50px;
+    border: 2px solid white;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+    font-size: 25px;
+    font-family: "Outfit", sans-serif;
+}
+
+.hero-connect:hover {
+    background: white;
+    color: black;
+}
+
+.hero-resume {
+    padding: 15px 30px;
+    border-radius: 50px;
+    border: 2px solid white;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+    font-family: "Outfit", sans-serif;
+}
+
+.hero-resume:hover {
+    background: white;
+    color: black;
+}
+
+.hero-connect:hover,
+.hero-resume:hover {
+    transform: scale(1.05);
+    transition: all 0.3s ease-in-out;
+}
+
+
+@media (max-width:768px) {
+    
+    .hero img{
+        margin-top: 120px;
+        width: 260px;
+    }
+
+    .hero h1{
+        margin-top: 50px;
+        width: 90%;
+        font-size: 50px;
+    }
+
+    .hero p{
+        width: 60%;
+        font-size: 18px;
+        line-height: 32px;
+        margin: 10px 0px;
+    }
+    
+    .hero-action {
+        gap: 16px;
+        font-size: 18px;
+        font-weight: 500;
+        margin-bottom: 50px;
+    }
+
+    .hero-connect {
+        height: 65px;
+        width: 250px;
+    }
+
+    .hero-resume{
+        padding: 20px 50px;
+        border-radius: 40px;
+    }
+
+}
